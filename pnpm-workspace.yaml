@@ -22,7 +22,7 @@ allowBuilds:
   vue-demi: false
   workerd: false
 catalog:
-  vite: npm:@voidzero-dev/vite-plus-core@1.2.0
+  vite: npm:@voidzero-dev/vite-plus-core@8.3.8001
   vite-plus: 1.2.0
 peerDependencyRules:
   allowAny:
